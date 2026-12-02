@@ -3,10 +3,6 @@
 
   <br />
 
-  <img src="./assets/avatar.png" alt="Kuriare7Rz" width="180" />
-
-  <br />
-
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=SHOW+UP+EARLY+MATTERS.;Early-phase+onchain+operator.;New+chains.+Testnets.+Mint+automation." alt="Typing SVG" />
 
   <br />
@@ -23,30 +19,14 @@
 
 ---
 
-## Kuriare7Rz
-
-**Early-phase onchain operator.** New chains, testnets, mint automation, and the signal tooling that spots things before the timeline does.
-
-> show up early matters.
-
-### Arsenal
-
-| Signal tooling | Mint ops |
-| --- | --- |
-| X follow-trackers, wallet intel, launch monitoring, Discord alerting | SeaDrop/OpenSea automation, FCFS/allowlist workflows, multi-wallet execution |
-| **Early-phase ops** | **AI agents** |
-| Testnet farming, new-chain exploration, protocol recon | Operator assistants, research helpers, workflow automation |
-
----
-
 ## Featured builds
 
 | Project | What it does |
 | --- | --- |
-| **[rouge](https://github.com/Kuriare7Rz/rouge-x-following-tracker)** — X following tracker ![stars](https://img.shields.io/github/stars/Kuriare7Rz/rouge-x-following-tracker?style=flat-square&color=8B5CF6&labelColor=000000) | Watches target accounts' following lists and fires Discord webhooks on new early-stage follows. Multi-session rotation, drift guard, triple dedupe. Node.js + PM2, zero dependencies. |
-| **[seadrop-noir-bot](https://github.com/Kuriare7Rz/seadrop-noir-bot)** — OpenSea SeaDrop mint bot ![stars](https://img.shields.io/github/stars/Kuriare7Rz/seadrop-noir-bot?style=flat-square&color=8B5CF6&labelColor=000000) | Telegram-controlled SeaDrop minter. Multi-wallet, snipe mode, RPC ranking, proxy rotation, stage-aware scheduled mints — now with `/wl`, a per-wallet eligibility checker (OpenSea + SeaDrop). |
-| **[blanc](https://github.com/Kuriare7Rz/blanc-nft-wallet-tracker)** — NFT wallet tracker ![stars](https://img.shields.io/github/stars/Kuriare7Rz/blanc-nft-wallet-tracker?style=flat-square&color=8B5CF6&labelColor=000000) | Real-time Discord alerts when tracked wallets mint, buy, sell, or sweep NFTs — webhook-driven, on-chain classified. |
-| **[jaune](https://github.com/Kuriare7Rz/jaune-evm-mint-bot)** — EVM mint sniper ![stars](https://img.shields.io/github/stars/Kuriare7Rz/jaune-evm-mint-bot?style=flat-square&color=8B5CF6&labelColor=000000) | OpenSea raw-transaction sniper for whitelist/FCFS mints: polls for the released mint tx, then fires a same-nonce gas ladder. |
+| **[rouge](https://github.com/Kuriare7Rz/rouge-x-following-tracker)** — X following tracker | Watches target accounts' following lists and fires Discord webhooks on new early-stage follows. Multi-session rotation, drift guard, triple dedupe. Node.js + PM2, zero dependencies. |
+| **[seadrop-noir-bot](https://github.com/Kuriare7Rz/seadrop-noir-bot)** — OpenSea SeaDrop mint bot | Telegram-controlled SeaDrop minter. Multi-wallet, snipe mode, RPC ranking, proxy rotation, stage-aware scheduled mints — now with `/wl`, a per-wallet eligibility checker (OpenSea + SeaDrop). |
+| **[blanc](https://github.com/Kuriare7Rz/blanc-nft-wallet-tracker)** — NFT wallet tracker | Real-time Discord alerts when tracked wallets mint, buy, sell, or sweep NFTs — webhook-driven, on-chain classified. |
+| **[jaune](https://github.com/Kuriare7Rz/jaune-evm-mint-bot)** — EVM mint sniper | OpenSea raw-transaction sniper for whitelist/FCFS mints: polls for the released mint tx, then fires a same-nonce gas ladder. |
 
 ---
 
@@ -55,32 +35,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,typescript,nodejs,react,nextjs,tailwind,solidity,docker,linux,git,github,cloudflare&perline=8" />
 </p>
-
----
-
-## Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kuriare7Rz&theme=github_dark" alt="Profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kuriare7Rz&theme=github_dark" alt="Stats" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kuriare7Rz&theme=github_dark" alt="Most commit language" />
-</div>
-
----
-
-## Now
-
-```txt
-> show up early
-> ship the tooling
-> keep receipts
-```
-
-- Running the rouge tracker fleet on live targets
-- Mint automation for upcoming drops
-- Early-phase intel: new chains, testnets, pre-launch protocols
-- AI-assisted ops workflows
 
 ---
 
