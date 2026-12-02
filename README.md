@@ -8,7 +8,7 @@
   <br />
 
   <a href="https://x.com/Kuriare7Rz"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000&color=8B5CF6" /></a>
-  <a href="https://t.me/wisnudlazer"><img src="https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111&color=26A5E4" /></a>
+  <a href="https://t.me/Kuriare7Rz"><img src="https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111&color=26A5E4" /></a>
   <a href="https://discord.gg/4txhucSua2"><img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=white&labelColor=111111&color=5865F2" /></a>
   <a href="https://github.com/Kuriare7Rz?tab=followers"><img src="https://img.shields.io/github/followers/Kuriare7Rz?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=8B5CF6" /></a>
 
