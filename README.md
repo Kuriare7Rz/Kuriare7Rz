@@ -3,7 +3,7 @@
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=SHOW+UP+EARLY+MATTERS.;Early-phase+onchain+operator.;New+chains.+Testnets.+Mint+automation." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=SHOW+UP+EARLY+MATTERS.;Early-phase+onchain+operator.;AI+agents.+New+chains.+Shipping+daily." alt="Typing SVG" />
 
   <br />
 
@@ -19,16 +19,26 @@
 
 ---
 
-## Featured builds
+Early-phase onchain operator from Indonesia. I build AI agents, launch
+tooling, trackers, and small games — then ship them in public, early.
+
+## Latest builds
 
 | Project | What it does |
 | --- | --- |
-| **[rouge](https://github.com/Kuriare7Rz/rouge-x-following-tracker)** — X following tracker | Watches target accounts' following lists and fires Discord webhooks on new early-stage follows. Multi-session rotation, drift guard, triple dedupe. Node.js + PM2, zero dependencies. |
-| **[seadrop-noir-bot](https://github.com/Kuriare7Rz/seadrop-noir-bot)** — OpenSea SeaDrop mint bot | Telegram-controlled SeaDrop minter. Multi-wallet, snipe mode, RPC ranking, proxy rotation, stage-aware scheduled mints — now with `/wl`, a per-wallet eligibility checker (OpenSea + SeaDrop). |
-| **[blanc](https://github.com/Kuriare7Rz/blanc-nft-wallet-tracker)** — NFT wallet tracker | Real-time Discord alerts when tracked wallets mint, buy, sell, or sweep NFTs — webhook-driven, on-chain classified. |
-| **[jaune](https://github.com/Kuriare7Rz/jaune-evm-mint-bot)** — EVM mint sniper | OpenSea raw-transaction sniper for whitelist/FCFS mints: polls for the released mint tx, then fires a same-nonce gas ladder. |
+| **[SubnetSentry](https://github.com/Kuriare7Rz/subnetsentry)** | Bittensor subnet health monitor with a live dashboard. [Dashboard](https://kuriare7rz.github.io/subnetsentry/) |
+| **[MemeVeil](https://github.com/Kuriare7Rz/memeveil)** | Sealed launch proofs for Four.meme on BNB Chain. [App](https://kuriare7rz.github.io/memeveil/) |
+| **[Lampu Terakhir](https://github.com/Kuriare7Rz/lampu-terakhir)** | Playable interactive narrative game. [Play](https://kuriare7rz.github.io/lampu-terakhir/) |
+| **[agent-thread](https://github.com/Kuriare7Rz/agent-thread)** | Threads cookie client: search, post, reply from your own browser session. |
+| **[rouge](https://github.com/Kuriare7Rz/rouge-x-following-tracker)** | Watches target accounts' following lists and fires Discord webhooks on new early-stage follows. |
+| **[blanc](https://github.com/Kuriare7Rz/blanc-nft-wallet-tracker)** | Real-time Discord alerts when tracked wallets mint, buy, sell, or sweep NFTs. |
+| **[seadrop-noir-bot](https://github.com/Kuriare7Rz/seadrop-noir-bot)** | Telegram-controlled OpenSea SeaDrop minter: multi-wallet, snipe mode, RPC ranking, proxy rotation. |
+| **[jaune](https://github.com/Kuriare7Rz/jaune-evm-mint-bot)** | OpenSea raw-transaction sniper for whitelist/FCFS mints with a same-nonce gas ladder. |
 
----
+## Now
+
+- Shipping daily across agent tooling, onchain monitors, and browser games.
+- Build log: [BUILDLOG.md](./BUILDLOG.md)
 
 ## Stack
 
