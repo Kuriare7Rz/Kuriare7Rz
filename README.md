@@ -26,6 +26,7 @@ tooling, trackers, and small games — then ship them in public, early.
 
 | Project | What it does |
 | --- | --- |
+| **[bytex](https://github.com/Kuriare7Rz/bytex)** | Event-driven algorithmic trading engine for .NET — one strategy runs unchanged in backtest, paper, and live, with fixed-point money. |
 | **[SubnetSentry](https://github.com/Kuriare7Rz/subnetsentry)** | Bittensor subnet health monitor with a live dashboard. [Dashboard](https://kuriare7rz.github.io/subnetsentry/) |
 | **[MemeVeil](https://github.com/Kuriare7Rz/memeveil)** | Sealed launch proofs for Four.meme on BNB Chain. [App](https://kuriare7rz.github.io/memeveil/) |
 | **[Lampu Terakhir](https://github.com/Kuriare7Rz/lampu-terakhir)** | Playable interactive narrative game. [Play](https://kuriare7rz.github.io/lampu-terakhir/) |
